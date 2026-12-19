@@ -1,0 +1,12 @@
+# TODO: pin each version once things work (run: pip freeze, then copy the versions here)
+# Core
+qiskit
+qiskit-aer
+qiskit-ibm-runtime
+# Classical math and plotting
+numpy
+scipy
+matplotlib
+# Notebooks and tests
+jupyter
+pytest
